@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "CVXpLW7CdNzRnAk79mHtO8JaEhpBJVpBkgDwuhyrz5o=",
+  "Source": "StanleyMovieBackEndAPI",
+  "BasePath": "_content/StanleyMovieBackEndAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

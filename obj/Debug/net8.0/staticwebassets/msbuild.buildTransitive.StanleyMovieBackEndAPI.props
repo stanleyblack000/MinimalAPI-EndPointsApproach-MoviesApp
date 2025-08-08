@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\StanleyMovieBackEndAPI.props" />
+</Project>

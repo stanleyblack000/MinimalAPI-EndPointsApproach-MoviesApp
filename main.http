@@ -1,0 +1,13 @@
+﻿
+
+          POST https://localhost:7077/movies
+          Content-type:application/json
+
+          {
+              "Name": "SpiderMan",
+              "Price": 80,
+              "ReleaseDate":"2001-03-31",
+              "GenreId":2
+          }
+
+
